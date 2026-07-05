@@ -6,15 +6,15 @@
 
 ### 💫 About Me:
 
-- 🔭 **Currently working on:** Distributed workflows, enterprise architectures, and core backend specifications as a Core Team Member & Full Stack Developer at GeoPathos[cite: 3].
-- 🌱 **Core Expertise:** Optimizing server-side environments, production-ready frameworks, secure RESTful APIs, and relational schemas to minimize system latency[cite: 3].
-- 🏆 **Certifications:** Credentialed by Infosys Springboard in Network Fundamentals (2026), Database Management Systems Part 1 & 2 (2025), and Deep Learning with Java (2025)[cite: 3].
-- 🎓 **Education:** Pursuing a Bachelor of Technology in Computer Science and Engineering at ABES Institute of Technology (AKTU), Ghaziabad[cite: 3].
-- 🧪 **Projects Built:** Developed a role-based Result Portal using MVC architecture (DAO/Bean layers) and architected spatial backend endpoints for the Integrated-FRA web application[cite: 3].
+- 🔭 **Currently working on:** Distributed workflows, enterprise architectures, and core backend specifications as a Core Team Member & Full Stack Developer at GeoPathos.
+- 🌱 **Core Expertise:** Optimizing server-side environments, production-ready frameworks, secure RESTful APIs, and relational schemas to minimize system latency.
+- 🏆 **Certifications:** Credentialed by Infosys Springboard in Network Fundamentals (2026), Database Management Systems Part 1 & 2 (2025), and Deep Learning with Java (2025).
+- 🎓 **Education:** Pursuing a Bachelor of Technology in Computer Science and Engineering at ABES Institute of Technology (AKTU), Ghaziabad.
+- 🧪 **Projects Built:** Developed a role-based Result Portal using MVC architecture (DAO/Bean layers) and implemented database optimizations over relational schemas.
 
 ---
 
-### 🌐 Socials:
+### 🌐 Contact & Socials:
 
 <p align="left">
   <a href="mailto:chiragmittal070704@gmail.com">
@@ -25,6 +25,8 @@
   </a>
 </p>
 
+🔗 **Email:** chiragmittal070704@gmail.com
+
 ---
 
 ### 💻 Tech Stack:
@@ -33,98 +35,70 @@
   <tr>
     <td align="center" width="96">
       <img src="https://skillicons.dev/icons?i=java" width="48" height="48" alt="Java" />
-      <br />Java[cite: 3]
+      <br />Java
     </td>
     <td align="center" width="96">
       <img src="https://skillicons.dev/icons?i=spring" width="48" height="48" alt="Spring Boot" />
-      <br />Spring Boot[cite: 3]
+      <br />Spring Boot
     </td>
     <td align="center" width="96">
       <img src="https://skillicons.dev/icons?i=hibernate" width="48" height="48" alt="Hibernate" />
-      <br />Hibernate[cite: 3]
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="Node.js" />
-      <br />Node.js[cite: 3]
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=express" width="48" height="48" alt="Express" />
-      <br />Express[cite: 3]
+      <br />Hibernate
     </td>
     <td align="center" width="96">
       <img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React" />
-      <br />React[cite: 3]
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=redux" width="48" height="48" alt="Redux" />
-      <br />Redux[cite: 3]
+      <br />React
     </td>
     <td align="center" width="96">
       <img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" />
-      <br />JavaScript[cite: 3]
+      <br />JavaScript
     </td>
     <td align="center" width="96">
       <img src="https://skillicons.dev/icons?i=c" width="48" height="48" alt="C" />
-      <br />C[cite: 3]
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL" />
-      <br />MySQL[cite: 3]
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=sqlite" width="48" height="48" alt="SQLite" />
-      <br />SQLite[cite: 3]
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" alt="Tailwind CSS" />
-      <br />Tailwind[cite: 3]
+      <br />C
     </td>
   </tr>
   <tr>
     <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL" />
+      <br />MySQL
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=sqlite" width="48" height="48" alt="SQLite" />
+      <br />SQLite
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" alt="Tailwind CSS" />
+      <br />Tailwind
+    </td>
+    <td align="center" width="96">
       <img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML5" />
-      <br />HTML5[cite: 3]
+      <br />HTML5
     </td>
     <td align="center" width="96">
       <img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS3" />
-      <br />CSS3[cite: 3]
+      <br />CSS3
     </td>
     <td align="center" width="96">
       <img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" />
-      <br />Git[cite: 3]
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" />
-      <br />GitHub[cite: 3]
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=idea" width="48" height="48" alt="IntelliJ IDEA" />
-      <br />IntelliJ[cite: 3]
-    </td>
-    <td align="center" width="96">
-      <!-- Empty space to balance grid -->
+      <br />Git
     </td>
   </tr>
+  <tr>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" />
+      <br />GitHub
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=idea" width="48" height="48" alt="IntelliJ" />
+      <br />IntelliJ
+    </td>
+    <td align="center" width="96"></td>
+    <td align="center" width="96"></td>
+    <td align="center" width="96"></td>
+    <td align="center" width="96"></td>
+  </tr>
 </table>
-
----
-
-### 📊 GitHub Stats:
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Chirag-772004&show_icons=true&theme=tokyonight&count_private=true" alt="Chirag's GitHub Stats" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chirag-772004&layout=compact&theme=tokyonight" alt="Top Languages" height="180" />
-</p>
-
----
-
-### 🏆 GitHub Trophies
-
-<p align="left">
-  <img src="https://github-profile-trophy.vercel.app/?username=Chirag-772004&theme=tokyonight" alt="GitHub Trophies" />
-</p>
 
 ---
 
